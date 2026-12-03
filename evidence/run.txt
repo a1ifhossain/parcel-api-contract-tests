@@ -1,0 +1,14 @@
+✔ registered parcel is retrievable with its initial status (143.2121ms)
+✔ simultaneous duplicate registrations admit one parcel (39.2722ms)
+✔ malformed JSON (16.999ms)
+✔ invalid identifier (12.061ms)
+✔ unsupported format (10.7994ms)
+✔ missing parcel returns a JSON error (10.2417ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 575.6068
